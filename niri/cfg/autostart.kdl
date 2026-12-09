@@ -4,4 +4,7 @@
     //spawn-sh-at-startup "qs -c noctalia-shell"
 	spawn-at-startup "ghostty"
     spawn-sh-at-startup "noctalia"
+    //spawn-sh-at-startup "qs -c ~/dotfiles/scripts/green.sh"
+    spawn-sh-at-startup "~/dotfiles/scripts/green.sh"
+    
 	
