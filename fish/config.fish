@@ -118,3 +118,4 @@ alias v2stp="sudo systemctl stop v2raya xray"
 alias v2res="sudo v2raya --reset-password"
 #test
 alias gparted="sudo -E gparted"
+alias gree="~/dotfiles/scripts/green.sh"
